@@ -20,7 +20,7 @@ Reimplement from [12-pinch](https://github.com/null-loop/12-pinch) - but better!
 * [ ] Step Forward
 * [ ] ImageScreen
 * [ ] Secret management approach
-* [ ] Approach to image generation
+* [ ] Approach to image generation - SkiaSharp?
 * [ ] Spotify - Need a Spotify client
 * [ ] GitStatus - Need a Git client
 * [ ] CI workflow - GH Actions
