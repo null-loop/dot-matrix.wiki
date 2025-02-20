@@ -33,7 +33,7 @@ Reimplement from [12-pinch](https://github.com/null-loop/12-pinch) - but better!
 * [ ] Documentation on my setup
 * [ ] Where to get config from?
 * [ ] Configurable matrix wrapper - max 1 channel
-* [ ] Extract bits of matrix config to external source
+* [ ] Extract bits of matrix config to external source - _exhaustive_ coverage of underlying library configuration
 * [ ] Extract screen setup to external config
 * [ ] Configurable remote scan code to command mapping
 * [ ] Local setup script?
